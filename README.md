@@ -49,8 +49,8 @@ Passionate about Artificial Intelligence | 🐧 Ubuntu Daily Driver
 
 ## 🌍 Languages
 
-- 🇪🇸 **Spanish** – Native
-- 🇬🇧 **English** – B2
+- **Spanish** – Native
+- **English** – B2
 
 ---
 
